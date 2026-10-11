@@ -11,6 +11,8 @@ import time
 import unittest
 
 
+import utils.transport
+import utils.session
 HERE = Path(__file__).resolve().parent
 APP_ID = "ai.storyteller.filmcraft"
 
